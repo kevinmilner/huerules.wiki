@@ -1,4 +1,5 @@
 == Lights ==
+
 |Name|Index|Unique ID|
 |---|---|---|
 |strip|5|0:17:88:01:03:e0:93:59-0b
@@ -10,6 +11,7 @@
 |accent 6|11|00:17:88:01:02:ea:4e:ab-0b|
 
 == Groups ==
+
 |Name|Index|
 |---|---|
 |Test Room|1|
@@ -17,6 +19,7 @@
 |Hall Accent|3|
 
 == Sensors ==
+
 |Name|ID|
 |---|---|
 |Kitchen Presence|3|
@@ -24,6 +27,7 @@
 |Custom Presence Status Tracker|18|
 
 == Scenes ==
+
 |Lights|Name|Unique ID|
 |---|---|---|
 |Strip|Relax|RSGlQC4Skxd8I8w
