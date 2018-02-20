@@ -22,6 +22,7 @@
 
 |Name|ID|
 |---|---|
+|Daylight|1|
 |Kitchen Presence|3|
 |Kitchen Light Level|4|
 |Custom Presence Status Tracker|18|
