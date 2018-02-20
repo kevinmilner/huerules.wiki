@@ -43,3 +43,4 @@
 |Accent|Nightlight|PF-IPXGvzi1E6FW|
 |Accent|Bright|w5q2YHya1MyfTQl|
 |Accent|Medium Bright|bgVXVqadhBp8dNd|
+|Accent|Extra Dimmed|SUfglnN1zzBkjBq|
